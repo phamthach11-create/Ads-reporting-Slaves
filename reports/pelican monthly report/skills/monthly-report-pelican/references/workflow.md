@@ -6,7 +6,7 @@
 - Keep the visual design and edit inherited elements in place.
 - Google Ads account: Larson Packaging Company.
 - Default Google Ads filter: campaign name contains `Pelican`.
-- Use enabled and paused campaigns when the report requires historical performance.
+- Include every in-scope Pelican campaign with Cost > 0 in the reporting period, regardless of current status (including ended, removed or archived when historical data is available). Do not restrict the status filter to enabled/paused.
 - Confirm the visible date range after every navigation because Google Ads may retain a stale URL parameter.
 
 ## Slide 1 — Reporting period
@@ -133,7 +133,7 @@ Use the GA4 property associated with Pelican/Larson Packaging.
 ## Lessons from the September run
 
 - Verify reporting month inside the deck: the August template was named July, but its cover and metric table were August.
-- Include enabled and paused Pelican campaigns with historical data; do not use current status as a substitute for activity in the reporting month.
+- Include all Pelican campaigns with Cost > 0 in the requested period, regardless of status; do not use current status as a substitute for spend in the reporting period.
 - Use only Pelican totals in every analysis; old template sections contained LPC/all-account metrics and rolling 30-day periods.
 - Preserve real missing-source categories in GA4 rankings; do not replace them with last month's preferred sources.
 - Historical regional cross-checking is superseded for Advisor analysis by the user instruction below. Use the combined Pelican scope in the Advisor prompt. Device screenshots still use the intended conversion metric.

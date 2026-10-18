@@ -31,4 +31,8 @@ Replace bracketed dates with the requested reporting periods. Keep the Pelican-o
 
 ## Matched locations
 
-> Give me a concise matched-location analysis for [current month], only campaigns whose names contain Pelican, including enabled and paused campaigns with historical data. Use Matched locations at Regions level. Cover cost, conversions, grouped cost/conversion, non-converting spend and measured geographic opportunities. Use combined Pelican Region data available to Advisor, not all-account or a single campaign as the combined total.
+> Give me a concise matched-location analysis for [current month], only campaigns whose names contain Pelican, including every in-scope campaign with Cost > 0 during the reporting period, regardless of current status. Use Matched locations at Regions level. Cover cost, conversions, grouped cost/conversion, non-converting spend and measured geographic opportunities. Use combined Pelican Region data available to Advisor, not all-account or a single campaign as the combined total.
+
+## Campaign scope for every prompt
+
+Include every Pelican campaign with Cost > 0 during the requested period, regardless of status, including paused, ended, removed or archived campaigns when historical data is available. Apply this to every analysis prompt and comparison period; never limit analysis to currently active campaigns.

@@ -31,3 +31,11 @@ Mỗi task cloud đã có môi trường riêng. Dùng checkout hiện có, khô
 ## Bàn giao và file phát sinh
 
 Áp dụng skill chung `../../../../skills/report-delivery-cleanup/SKILL.md` (đường dẫn tính từ thư mục skill này). Sau bàn giao hỏi người dùng báo cáo đã xong chưa. Khi xác nhận xong, kiểm tra và liệt kê file nháp/raw data/file phát sinh cùng vị trí lưu để người dùng chọn xóa; không tự xóa. Quy tắc này thay thế mọi quyền dọn file được suy ra từ lịch sử cũ.
+
+## Campaign có chi tiêu trong kỳ — quy tắc chung
+
+- Xét Cost trong đúng khoảng ngày báo cáo. Mọi campaign thuộc phạm vi báo cáo có **Cost > 0** phải được thể hiện trong dữ liệu báo cáo, bất kể trạng thái: enabled/active, paused, ended/completed, removed/archived hoặc trạng thái khác.
+- Không lọc chỉ campaign đang chạy. Mở phạm vi trạng thái đầy đủ, kể cả campaign đã dừng, kết thúc hoặc bị gỡ/lưu trữ nếu nền tảng cung cấp lịch sử; lọc theo chi tiêu trong kỳ, không theo trạng thái hiện tại. Nếu không truy cập được phần lịch sử có chi tiêu, báo thiếu dữ liệu thay vì bỏ qua âm thầm.
+- Campaign có chi tiêu phải được đưa vào các bảng campaign được yêu cầu và tổng/KPI tương ứng. Với báo cáo dùng biểu đồ hoặc bảng tổng hợp, tính đủ đóng góp của campaign; vẫn giữ quy tắc top/Other và giới hạn bảng keyword riêng, không tự thêm bảng mới vào mẫu.
+- Quy tắc này không đổi phạm vi công ty, tài khoản hoặc phần báo cáo: Pelican vẫn chỉ campaign tên chứa Pelican; các phần LPC yêu cầu loại subscriber vẫn loại subscriber. Không lấy campaign ngoài phạm vi để bù tổng. Trong phạm vi được phép, trạng thái không phải lý do loại campaign có chi tiêu.
+- Áp dụng cho mọi nền tảng (Google, LinkedIn, X, OpenAI Ads...) và kỳ so sánh. Kiểm tra các campaign có Cost > 0 trong nguồn đã được phản ánh đầy đủ trong phạm vi báo cáo. Giữ dữ liệu gốc và cập nhật tham chiếu/tổng khi danh sách campaign thay đổi.
