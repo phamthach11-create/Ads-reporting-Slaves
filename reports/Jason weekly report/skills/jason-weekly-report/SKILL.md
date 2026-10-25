@@ -51,3 +51,12 @@ description: Thực hiện báo cáo tuần cho Jason về Ballistix, Automate I
 - Campaign có chi tiêu phải được đưa vào các bảng campaign được yêu cầu và tổng/KPI tương ứng. Với báo cáo dùng biểu đồ hoặc bảng tổng hợp, tính đủ đóng góp của campaign; vẫn giữ quy tắc top/Other và giới hạn bảng keyword riêng, không tự thêm bảng mới vào mẫu.
 - Quy tắc này không đổi phạm vi công ty, tài khoản hoặc phần báo cáo: Pelican vẫn chỉ campaign tên chứa Pelican; các phần LPC yêu cầu loại subscriber vẫn loại subscriber. Không lấy campaign ngoài phạm vi để bù tổng. Trong phạm vi được phép, trạng thái không phải lý do loại campaign có chi tiêu.
 - Áp dụng cho mọi nền tảng (Google, LinkedIn, X, OpenAI Ads...) và kỳ so sánh. Kiểm tra các campaign có Cost > 0 trong nguồn đã được phản ánh đầy đủ trong phạm vi báo cáo. Giữ dữ liệu gốc và cập nhật tham chiếu/tổng khi danh sách campaign thay đổi.
+
+## X Ads — metric Leads được xác nhận ngày 25/10/2026
+
+- Lấy đúng metric có tên **Leads** trong X Ads cho tài khoản, campaign và khoảng ngày báo cáo. Đây là chỉ số người dùng yêu cầu.
+- Không dùng Results, Purchases, tổng Conversions hoặc event khác thay cho Leads, kể cả khi campaign có mục tiêu lead. Đọc tên cột trên UI hoặc header bản xuất, không suy đoán theo vị trí cột hay mục tiêu campaign.
+- Nếu chưa thấy cột Leads, dùng bộ chọn cột của X Ads để hiển thị metric Leads. Nếu công cụ không truy cập được metric này, báo thiếu; không tự lấy metric khác hoặc gán 0. Chỉ ghi 0 khi nguồn xác nhận Leads bằng 0.
+- Trong template hiện tại, sheet Ballistix: J65 là Leads, các dòng campaign bên dưới ghi giá trị Leads tương ứng; J68 là tổng, B72 tham chiếu tổng này. Nếu danh sách campaign thay đổi, cập nhật vùng SUM và tham chiếu theo vị trí thực tế.
+- Cost per lead của tổng = tổng Spend / tổng Leads; không lấy trung bình CPL campaign. K68 của mẫu hiện trống trong khi B73 tham chiếu K68: khi tạo báo cáo, cập nhật công thức tổng CPL đúng vị trí, không để ô trống bị hiểu thành CPL bằng 0. Nếu Leads bằng 0, hiển thị dấu không xác định phù hợp, không coi CPL bằng 0 là hiệu suất tốt.
+- Giữ nguyên format, phần phân tích và ảnh; quy tắc campaign có Cost > 0 bất kể trạng thái vẫn áp dụng.
