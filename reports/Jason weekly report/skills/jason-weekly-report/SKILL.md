@@ -60,3 +60,11 @@ description: Thực hiện báo cáo tuần cho Jason về Ballistix, Automate I
 - Trong template hiện tại, sheet Ballistix: J65 là Leads, các dòng campaign bên dưới ghi giá trị Leads tương ứng; J68 là tổng, B72 tham chiếu tổng này. Nếu danh sách campaign thay đổi, cập nhật vùng SUM và tham chiếu theo vị trí thực tế.
 - Cost per lead của tổng = tổng Spend / tổng Leads; không lấy trung bình CPL campaign. K68 của mẫu hiện trống trong khi B73 tham chiếu K68: khi tạo báo cáo, cập nhật công thức tổng CPL đúng vị trí, không để ô trống bị hiểu thành CPL bằng 0. Nếu Leads bằng 0, hiển thị dấu không xác định phù hợp, không coi CPL bằng 0 là hiệu suất tốt.
 - Giữ nguyên format, phần phân tích và ảnh; quy tắc campaign có Cost > 0 bất kể trạng thái vẫn áp dụng.
+
+## X Ads — Cost per leads được xác nhận ngày 25/10/2026
+
+- Metric liên quan cần lấy trực tiếp từ X dashboard là **Cost per leads**, đi cùng metric **Leads**. Dùng đúng cột này cho CPL campaign; không thay bằng Cost per result, Cost per purchase hoặc Cost per conversion khác.
+- Bật cột trong bộ chọn cột nếu chưa hiển thị. Đọc đúng tên metric nguồn; nếu thiếu hoặc không truy cập được thì báo thiếu, không tự thay bằng chỉ số khác hoặc số 0.
+- Trong mẫu Ballistix, cột K có nhãn Cost per lead: điền giá trị Cost per leads từ dashboard cho từng campaign tương ứng. Giữ format và nhãn mẫu.
+- Nếu dashboard có tổng Cost per leads đúng cùng phạm vi campaign và kỳ báo cáo, lấy trực tiếp tổng đó cho hàng tổng. Nếu không có tổng phù hợp, tính CPL tổng = tổng Spend / tổng Leads; không lấy trung bình CPL campaign. Cập nhật ô tổng được B73 tham chiếu (K68 trong mẫu); không giữ ô tổng trống.
+- Giữ dấu không xác định khi nguồn không có CPL, đặc biệt khi Leads bằng 0. Không biến dấu thiếu thành CPL bằng 0.

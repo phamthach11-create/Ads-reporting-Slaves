@@ -16,3 +16,5 @@ Nền tảng mẫu: Ballistix — Google, LinkedIn, OpenAI, X; Automate IT — G
 ## X Ads Leads
 
 Người dùng xác nhận ngày 25/10/2026: lấy đúng metric **Leads** trong X Ads. Không thay bằng Results, Purchases hoặc tổng Conversions. Mẫu Ballistix dùng cột J cho Leads và tổng J68 → B72; CPL tổng cần tính từ Spend / Leads, không lấy giá trị 0 do ô K68 trống. File mẫu giữ nguyên; khi tạo báo cáo cập nhật công thức theo dữ liệu thực tế.
+
+Người dùng xác nhận thêm metric **Cost per leads** trong X dashboard. Lấy trực tiếp cho CPL từng campaign (cột K trong mẫu), đi cùng Leads; không thay bằng cost của loại conversion khác. Tổng dùng giá trị dashboard đúng phạm vi nếu có, nếu không tính tổng Spend / tổng Leads.
