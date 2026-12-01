@@ -2,7 +2,7 @@
 
 ## Source setup
 
-- Use the prior month's SKB PPTX as the template.
+- Use the latest reviewed SKB presentation, starting with October 2026. Use https://larsonpkg.com/skb/ for the domain overview.
 - Keep the visual design and edit inherited elements in place.
 - Google Ads account: Larson Packaging Company.
 - Default Google Ads filter: campaign name contains `SKB`.
