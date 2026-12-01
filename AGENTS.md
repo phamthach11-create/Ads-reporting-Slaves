@@ -12,6 +12,8 @@ Mỗi báo cáo mới phải có thư mục riêng `reports/<tên báo cáo>/`, 
 
 Khi người dùng yêu cầu Jason weekly report, đọc `reports/Jason weekly report/skills/jason-weekly-report/SKILL.md`. Đây là báo cáo tuần cho Jason gồm Ballistix, Automate IT và Larson Packaging. LPC monthly report và Pelican monthly report thuộc Larson Packaging, nhưng vẫn có skill và mẫu riêng; không tự áp dụng quy tắc báo cáo tháng cho báo cáo tuần.
 
+Khi làm SKB monthly report, đọc `reports/skb monthly report/skills/monthly-report-skb/SKILL.md`. Bộ lọc tên campaign Google Ads là `SKB` cho cả hai kỳ.
+
 ## Quy tắc chung sau bàn giao mọi báo cáo
 
 Đọc và áp dụng `skills/report-delivery-cleanup/SKILL.md` khi làm bất kỳ báo cáo nào. Sau khi bàn giao bản final, hỏi người dùng báo cáo đã xong chưa. Khi người dùng xác nhận xong, rà soát và khai báo các file phát sinh (nháp, raw data tải về, file tạm và các file khác), kèm đường dẫn thư mục lưu và dung lượng nếu có, để người dùng chọn giữ hoặc xóa. Xác nhận xong không phải quyền xóa; chỉ xóa các file người dùng lựa chọn rõ ràng. Giữ bản final và các tài nguyên tái sử dụng không được chỉ định xóa. Quy tắc này áp dụng cả các loại báo cáo thêm sau này.
